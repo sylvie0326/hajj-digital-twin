@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+/screenshots/
+/work/
 
 # debug
 npm-debug.log*
